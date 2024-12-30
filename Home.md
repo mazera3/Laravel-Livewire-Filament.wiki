@@ -168,3 +168,22 @@ public function boot(): void
 - [UserPolicy](https://github.com/mazera3/Laravel-React-Filament/blob/main/app//Policies/UserPolicy.php)
 - [RolePolicy](https://github.com/mazera3/Laravel-React-Filament/blob/main/app//Policies/RolePolicy.php)
 - [PermissionPolicy](https://github.com/mazera3/Laravel-React-Filament/blob/main/app//Policies/PermissionPolicy.php)
+
+# Implementando Widgets
+- [Filament Widgets](https://filamentphp.com/docs/3.x/widgets/installation)
+- [Vídeo: How to Create a Dashboard Using Stats, Widgets & Tables in FilamentPHP - FilamentPHP for Beginners](https://youtu.be/lBOQnPUWyZ0?si=BpJy9DNLwnxTnYul)
+```sh
+# instalar widgets
+composer require filament/widgets:"^3.2" -W
+php artisan filament:install --widgets
+npm install tailwindcss @tailwindcss/forms @tailwindcss/typography postcss postcss-nesting autoprefixer --save-dev
+# instalar laravel-trend
+composer require flowframe/laravel-trend
+npm run dev
+php artisan vendor:publish --tag=filament-config
+composer update
+php artisan filament:upgrade
+# criar widgets StatsOverview e UserChart no panel
+php artisan make:filament-widget StatsOverview --stats-overview
+php artisan make:filament-widget UserChart --chart
+```
