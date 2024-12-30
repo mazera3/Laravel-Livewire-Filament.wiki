@@ -62,3 +62,14 @@ php artisan optimize:clear # ou php artisan config:clear
 # cria a tabela permission, roles e relacionamentos
 php artisan migrate # atualizar a base de dados
 ```
+## Criar Sedeer Permission
+```sh
+php artisan make:seeder PermissionSeeder # criar seed PermissionSeeder
+php artisan migrate:refresh --seed
+# editar PermissionSeeder
+```
+[PermissionSeeder](database/seeders/PermissionSeeder.php)
+```sh
+# isso criara roles, permissions e 4 usuários: admin, gerente, usuario e convidade
+php artisan db:seed --class=PermissionSeeder
+```
