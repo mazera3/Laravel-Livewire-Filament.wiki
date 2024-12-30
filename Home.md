@@ -119,3 +119,19 @@ ph artisan make:filament-resource Role
 # Editer RoleResource
 ```
 - [RoleResource](https://github.com/mazera3/Laravel-React-Filament/blob/main/app/Filament/Resources/RoleResource.php)
+
+# Model Permissions e Roles e User
+```sh
+# Criar model Permission
+# extender de Spatie\Permission\Models\Permission
+php artisan make:model Permission
+
+# Criar model Role
+# extender de Spatie\Permission\Models\Role
+php artisan make:model Role
+
+# Models User
+# implementar de FilamentUser
+class User extends Authenticatable implements FilamentUser
+```
+
