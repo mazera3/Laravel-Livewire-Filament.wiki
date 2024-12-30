@@ -192,7 +192,6 @@ protected function getStats(): array
             Stat::make('Usuários', User::count())
                 ->description('Users Registred')
                 ->descriptionIcon('heroicon-m-user-group', IconPosition::Before)
-                ->chart([7, 2, 10, 3, 15, 4, 17])
                 ->color('success'), # success, gray, danger, info, primary, warning
             # outros Stats
         ];
