@@ -149,4 +149,6 @@ php artisan make:policy PermissionPolicy --model=Permission
 # Models User
 # implementar de FilamentUser
 class User extends Authenticatable implements FilamentUser
+# usar HasRoles na classe.
+use HasRoles
 ```
