@@ -65,7 +65,7 @@ php artisan migrate # atualizar a base de dados
 ## Criar Sedeer Permission
 ```sh
 php artisan make:seeder PermissionSeeder # criar seed PermissionSeeder
-php artisan migrate:refresh --seed
+``
 # editar PermissionSeeder
 ```
 - [PermissionSeeder](https://github.com/mazera3/Laravel-React-Filament/blob/main/database/seeders/PermissionSeeder.php)
