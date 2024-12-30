@@ -151,4 +151,15 @@ php artisan make:policy PermissionPolicy --model=Permission
 class User extends Authenticatable implements FilamentUser
 # usar HasRoles na classe.
 use HasRoles
+# acrescentar a função com a permissão de Access Panel
+public function canAccessPanel(Panel $panel): bool
+    {return $this->hasPermissionTo('Access Panel');}
+# em AppServiceProvider acrescentar a linha de código:
+public function boot(): void
+    {
+       # acrescentar
+        Gate::before(function ($user, $ability) {
+            return $user->hasRole('Admin') ? true : null;
+        });
+    }
 ```
