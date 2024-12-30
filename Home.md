@@ -1,16 +1,33 @@
-# instalar filament
-composer require filament/filament:"^3.2" -W
-# instyalar panels
-php artisan filament:install --panels
-# instalar usuario admin
-php artisan make:filament-user
-# Usuario: Admin
-# Email: admin@admin.com
-# Senha: 123456
+# Projeto Laravel-React-Filament
+## Requisitos
 
-# editar aruivo env com as credencias do banco de dados
-cp .env.example .env
-# DB_CONNECTION=mysql
-# DB_DATABASE=projeto00
-# DB_USERNAME="usuario root"
-# DB_PASSWORD="senha"
+* PHP 8.2 ou superior;
+* MySQL 8 ou superior;
+* Composer;
+* Node.js 20 ou superior;
+* filamente 3.2 ou superior
+* git
+* laravel-pt-BR-localization
+
+## Instalação do laravel com Breeze
+```sh
+laravel new Laravel-React-Filament # instalação do laravel
+composer require laravel/breeze --dev # instalação do breeze
+php artisan breeze:install # Na tela inicial escolha: React with Inertia; Dark mode; PHPUnit
+
+# editar arquivo .env com as credencias do banco de dados
+cp .env.example .env # altera as variáveis
+DB_CONNECTION=mysql
+DB_DATABASE=laravel_react_filament
+DB_USERNAME=root #  "seu usuario root do mysql (no xamps é root)"
+DB_PASSWORD=  #"sua senha para acessar (no xamps é em branco)"
+
+APP_TIMEZONE='America/Sao_Paulo' # UTC
+APP_URL=http://localhost:8000 # porta 8000
+APP_LOCALE=pt_BR # en
+QUEUE_CONNECTION=sync # database
+
+php artisan migrate # executar a migração
+
+php artisan serve # executar a aplicação
+```
