@@ -118,4 +118,4 @@ php artisan make:filament-resource Permission --generate
 ph artisan make:filament-resource Role
 # Editer RoleResource
 ```
-- [PermissionResource](https://github.com/mazera3/Laravel-React-Filament/blob/main/app/Filament/Resources/RoleResource.php)
+- [RoleResource](https://github.com/mazera3/Laravel-React-Filament/blob/main/app/Filament/Resources/RoleResource.php)
