@@ -106,4 +106,16 @@ $this->call([ PermissionSeeder::class, UserSeeder::class, ]);
 ```sh
 php artisan db:seed # executar seeder
 ```
-
+# Resourse Permission e Roles
+```sh
+# criar app/Filament/Resources/PermissionResource.php
+php artisan make:filament-resource Permission --generate
+# Editer PermissionResource
+```
+- [PermissionResource](app/Filament/Resources/PermissionResource.php)
+# criar resourse Role: app/Filament/Resources/RolesResource.php
+```sh
+ph artisan make:filament-resource Role
+# Editer RoleResource
+```
+- [PermissionResource](app/Filament/Resources/RoleResource.php)
