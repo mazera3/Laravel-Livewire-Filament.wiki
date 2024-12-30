@@ -68,7 +68,7 @@ php artisan make:seeder PermissionSeeder # criar seed PermissionSeeder
 php artisan migrate:refresh --seed
 # editar PermissionSeeder
 ```
-[PermissionSeeder](https://github.com/mazera3/Laravel-React-Filament/blob/main/database/seeders/PermissionSeeder.php)
+- [PermissionSeeder](https://github.com/mazera3/Laravel-React-Filament/blob/main/database/seeders/PermissionSeeder.php)
 ```sh
 # isso criara roles, permissions e 4 usuários: admin, gerente, usuario e convidade
 php artisan db:seed --class=PermissionSeeder
