@@ -113,8 +113,8 @@ php artisan make:filament-resource Permission --generate
 # Editer PermissionResource
 ```
 - [PermissionResource](app/Filament/Resources/PermissionResource.php)
-# criar resourse Role: app/Filament/Resources/RolesResource.php
 ```sh
+# criar resourse Role: app/Filament/Resources/RolesResource.php
 ph artisan make:filament-resource Role
 # Editer RoleResource
 ```
