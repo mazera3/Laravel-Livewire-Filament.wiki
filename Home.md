@@ -112,10 +112,10 @@ php artisan db:seed # executar seeder
 php artisan make:filament-resource Permission --generate
 # Editer PermissionResource
 ```
-- [PermissionResource](app/Filament/Resources/PermissionResource.php)
+- [PermissionResource](https://github.com/mazera3/Laravel-React-Filament/blob/main/app/Filament/Resources/PermissionResource.php)
 ```sh
 # criar resourse Role: app/Filament/Resources/RolesResource.php
 ph artisan make:filament-resource Role
 # Editer RoleResource
 ```
-- [PermissionResource](app/Filament/Resources/RoleResource.php)
+- [PermissionResource](https://github.com/mazera3/Laravel-React-Filament/blob/main/app/Filament/Resources/RoleResource.php)
