@@ -102,7 +102,7 @@ User::factory()->count(100)->create()->each(function ($usr) {$usr->assignRole('G
 # DatabaseSeeder: public function run() deve esta assim:
 $this->call([ PermissionSeeder::class, UserSeeder::class, ]);
 ```
-### Executar seed
+## Executar seed
 ```sh
 php artisan db:seed # executar seeder
 ```
