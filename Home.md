@@ -129,10 +129,6 @@ php artisan make:model Permission
 # Criar model Role
 # extender de Spatie\Permission\Models\Role
 php artisan make:model Role
-
-# Models User
-# implementar de FilamentUser
-class User extends Authenticatable implements FilamentUser
 ```
 # Gerando Policies
 - Cria políticas para User, Role e Permission
@@ -150,5 +146,7 @@ php artisan make:policy PermissionPolicy --model=Permission
 # Configurando Acesso ao Panel
 - [Authorizing access to the panel](https://filamentphp.com/docs/3.x/panels/users#authorizing-access-to-the-panel)
 ```sh
-
+# Models User
+# implementar de FilamentUser
+class User extends Authenticatable implements FilamentUser
 ```
