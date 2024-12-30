@@ -44,16 +44,7 @@ php artisan make:filament-resource User --generate
 
 
 
-# Model Permissions e Roles
-```sh
-# Criar model Permission
-# extender de Spatie\Permission\Models\Permission
-php artisan make:model Permission
 
-# Criar model Role
-# extender de Spatie\Permission\Models\Role
-php artisan make:model Role
-```
 # Gerando Policies
 - Cria políticas para User, Role e Permission
 ```sh
