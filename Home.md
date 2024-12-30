@@ -243,7 +243,6 @@ php artisan migrate:refresh --seeder
 
 # Criar uma classe de exportador para a model User
 php artisan make:filament-exporter User --generate
-QUEUE_CONNECTION=sync # editar .env: # database
 php artisan make:filament-importer User --generate
 # editar UserResource na propriedade: headerActions e bulkActions
 ->headerActions([
