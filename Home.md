@@ -40,7 +40,7 @@ php artisan lang:publish
 composer require lucascudo/laravel-pt-br-localization --dev
 php artisan vendor:publish --tag=laravel-pt-br-localization # Publique as traduções
 # arquivo .env:  APP_LOCALE=pt_BR
-
+```
 ## Criar resource User
 ```sh
 # Automatically generating forms and tables
