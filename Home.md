@@ -184,7 +184,7 @@ php artisan vendor:publish --tag=filament-config
 composer update
 php artisan filament:upgrade
 ```
-criar widgets
+# criar widgets
 ```sh
 # criar widgets StatsOverview e UserChart no panel
 php artisan make:filament-widget StatsOverview --stats-overview
