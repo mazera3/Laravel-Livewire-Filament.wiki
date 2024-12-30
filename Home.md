@@ -162,4 +162,9 @@ public function boot(): void
             return $user->hasRole('Admin') ? true : null;
         });
     }
+
+# editar políticas
 ```
+- [UserPolicy](./app/Policies/UserPolicy.php)
+- [RolePolicy](./app/Policies/RolePolicy.php)
+- [PermissionPolicy](./app/Policies/PermissionPolicy.php)
