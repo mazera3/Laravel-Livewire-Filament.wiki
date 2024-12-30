@@ -146,5 +146,9 @@ php artisan make:policy RolePolicy --model=Role
 
 # cria app/Policies/PermissionPolicy.php
 php artisan make:policy PermissionPolicy --model=Permission
+```
+# Configurando Acesso ao Panel
+- [Authorizing access to the panel](https://filamentphp.com/docs/3.x/panels/users#authorizing-access-to-the-panel)
+```sh
 
 ```
