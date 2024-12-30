@@ -165,6 +165,6 @@ public function boot(): void
 
 # editar políticas
 ```
-- [UserPolicy](./app/Policies/UserPolicy.php)
-- [RolePolicy](./app/Policies/RolePolicy.php)
-- [PermissionPolicy](./app/Policies/PermissionPolicy.php)
+- [UserPolicy](https://github.com/mazera3/Laravel-React-Filament/blob/main/app//Policies/UserPolicy.php)
+- [RolePolicy](https://github.com/mazera3/Laravel-React-Filament/blob/main/app//Policies/RolePolicy.php)
+- [PermissionPolicy](https://github.com/mazera3/Laravel-React-Filament/blob/main/app//Policies/PermissionPolicy.php)
