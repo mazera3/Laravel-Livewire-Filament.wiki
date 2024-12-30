@@ -120,7 +120,7 @@ ph artisan make:filament-resource Role
 ```
 - [RoleResource](https://github.com/mazera3/Laravel-React-Filament/blob/main/app/Filament/Resources/RoleResource.php)
 
-# Model Permissions e Roles e User
+# Model Permissions, Roles e User
 ```sh
 # Criar model Permission
 # extender de Spatie\Permission\Models\Permission
