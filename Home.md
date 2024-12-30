@@ -183,6 +183,9 @@ npm run dev
 php artisan vendor:publish --tag=filament-config
 composer update
 php artisan filament:upgrade
+```
+criar widgets
+```sh
 # criar widgets StatsOverview e UserChart no panel
 php artisan make:filament-widget StatsOverview --stats-overview
 # editar e deixar assim: User::count() para a model User
@@ -198,4 +201,17 @@ protected function getStats(): array
     }
 
 php artisan make:filament-widget UserChart --chart
+
+#  para a model User
+# editar e deixar assim a função: protected function getData()
+$data = Trend::model(User::class)->between( start: now()->startOfYear(), end: now()->endOfYear(), )->perMonth()->count();
+return ['datasets' => [['label' => 'Usuários',
+            'data' => $data->map(fn(TrendValue $value) => $value->aggregate),
+            'backgroundColor' => '#ADFF2F',
+            'borderColor' => '#0000CD', ],
+], 'labels' => $data->map(fn(TrendValue $value) => $value->date),];
+# a função: protected function getType():
+    {return 'bar'; }
+# a função public function getDescription():
+    { return 'O número de usuários registrados por mês!'; }
 ```
